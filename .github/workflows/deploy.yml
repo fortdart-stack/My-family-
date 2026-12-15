@@ -11,7 +11,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { channel: stable }
       - run: unzip -q -o my-family-stage1.zip
-      - run: |
+      - run: |      - run: sed -i "1a import 'package:supabase_flutter/supabase_flutter.dart';" my-family/app/lib/features/home/settings_screen.dart
           cd my-family/app
           flutter create . --platforms web --project-name my_family --org com.family
           flutter pub get
