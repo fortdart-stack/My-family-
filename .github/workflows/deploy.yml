@@ -21,7 +21,7 @@ jobs:
           cd my-family/app
           flutter create . --platforms web --project-name my_family --org com.family
           flutter pub get
-          flutter build web --release --base-href "/${{ github.event.repository.name }}/" --dart-define=SUPABASE_URL=https://waquylhhiyymxbgrqncz.supabase.co/ --dart-define=SUPABASE_ANON_KEY=sb_publishable_LXcxMCjRAE1NICnA6mus3g_JXviKMub
+          flutter build web --release --base-href "/${{ github.event.repository.name }}/" --dart-define=SUPABASE_URL=https://waquylhhiyymxbgrqncz.supabase.co --dart-define=SUPABASE_ANON_KEY=sb_publishable_LXcxMCjRAE1NICnA6mus3g_JXviKMub
       - uses: actions/upload-pages-artifact@v3
         with: { path: my-family/app/build/web }
   deploy:
