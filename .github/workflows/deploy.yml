@@ -11,7 +11,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { channel: stable }
       - name: Unpack project
-        run: unzip -q -o my-family-stage1.zip
+        run: for z in $(ls *.zip | sort -V); do unzip -q -o "$z"; done
       - name: Patch missing import
         run: |
           f=my-family/app/lib/features/home/settings_screen.dart
